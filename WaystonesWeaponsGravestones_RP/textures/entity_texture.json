@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "wwg_rp",
+  "texture_name": "atlas.entities",
+  "texture_data": {
+    "gravestone": {
+      "textures": "textures/entity/gravestone"
+    },
+    "waystone": {
+      "textures": "textures/entity/waystone"
+    }
+  }
+}

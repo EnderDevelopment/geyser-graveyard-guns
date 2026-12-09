@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "wwg_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "ruby_sword": {
+      "textures": "textures/items/ruby_sword"
+    },
+    "ruby_battleaxe": {
+      "textures": "textures/items/ruby_battleaxe"
+    },
+    "waystone_activator": {
+      "textures": "textures/items/waystone_activator"
+    }
+  }
+}
